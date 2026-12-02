@@ -1,8 +1,8 @@
 class Skey < Formula
   desc "Store secrets in the macOS Keychain instead of .env files"
   homepage "https://github.com/romanjoffee/skey"
-  url "https://github.com/romanjoffee/skey/releases/download/v1.0.0/skey_1.0.0_darwin_all.tar.gz"
-  sha256 "11921c1e0de6863da1cd4d00649835a7a878b852fe521f5d945d24a7548be438"
+  url "https://github.com/romanjoffee/skey/releases/download/v1.0.1/skey_1.0.1_darwin_all.tar.gz"
+  sha256 "f43046469795e91fdb43a174743c012906734cb9302be700cb02506ca203d9ee"
 
   depends_on :macos
 
